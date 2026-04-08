@@ -1,0 +1,257 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: aliceblue;
+}
+body{
+
+    
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height:100vh;
+    position: relative;
+    background-repeat: no-repeat;
+    background-image: linear-gradient(rgb(24, 20, 20) 70%,rgb(116, 10, 10));
+
+}
+body::after{
+    content: "";
+    position: absolute;
+    
+    clip-path: circle(40% at right 70%);
+    background-color: blue;
+    width: 100%;
+    height: 100vh;
+    z-index: -1;
+}
+section{
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(240, 240, 240, 0.301);
+    height: 80vh;
+    width: 80%;
+    border-radius: 35px;
+    backdrop-filter: blur(15px);
+    overflow: hidden;
+}
+
+ul{
+    justify-content: space-between;
+    display: flex;
+    list-style: none;
+    margin: 10px;
+}
+li{
+    margin: 0 10px;
+}
+.logo{
+    display: flex;
+    align-items: flex-end;
+    margin:0 10px ;
+    font-size: 18px;
+    font-weight: 600;
+}
+.home{
+    font-size: 22px;
+    font-weight: 800;
+}
+a{
+    text-decoration: none;
+    transition: .2s;
+}
+a:hover{
+    font-size: 25px;
+    border-radius: 7px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.76) 50%,rgba(255, 0, 0, 0.856));
+}
+.arabic{
+    margin: auto ;
+    align-self: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    
+    height: 100vh;
+    width: 100%;
+    border-radius: 35px;
+    backdrop-filter: blur(10px);
+    
+} 
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    background:linear-gradient(transparent 70%,rgba(16, 16, 133, 0.986)) ;
+    padding: 30px;
+    margin-left:  25px;
+    margin-bottom: 10px;
+    width: 250px;
+    border-radius: 20px;
+    transition: .5s;
+}
+.image{
+    margin-right: 20px;
+    margin-bottom: 10px;
+    
+
+}
+img{
+    width: 250px;
+    border-radius:50%;
+    transition: .5s;
+    border: 1px solid rgba(153, 22, 22, 0.466);
+}
+p{
+    word-spacing:3px ;
+}
+h1{
+    transition: .5s;
+    letter-spacing: 2px;
+}
+h1:hover{
+    font-size: 35px;
+}
+button{
+    color: brown;
+    padding: 5px;
+    border-radius: 20px;
+    transition: .2s;
+}
+button:hover{
+    color: rgb(108, 165, 42);
+    padding: 7px;
+    border-radius: 25px;
+}
+@media (max-width:900px) and (min-width:500px){
+    .arabic{
+        display: flex;
+        align-items: center;
+    }
+    img {
+    width: 300px;
+    };
+    .container {
+    
+    margin: 15px;
+    padding: 10px;
+    height: 350px;
+    }
+    h1{
+        font-size: 35px;
+    }
+    h1:hover{
+        font-size: 40px;
+    }
+}
+@media (max-width:750px) and (min-width:450px){
+    body::after{
+        position: absolute;
+        clip-path: circle(60% at bottom );
+    }
+    section{
+        width: 95%;
+        height: 70vh;
+    }
+    .arabic{
+        display: flex;
+        align-items: center;
+        
+    }
+    img {
+    width: 200px;
+    };
+    .container {
+    
+    
+    
+    height: 350px;
+    }
+    h1{
+        font-size: 35px;
+    }
+    h1:hover{
+        font-size: 40px;
+    }
+}
+@media (max-width:2000px) and (min-width:900px){
+    section{
+        width: 80%;
+        height: 85vh;
+    }
+    .arabic{
+        display: flex;
+        align-items: center;
+    }
+    img {
+    width: 320px;
+    };
+    .container {
+    
+    margin: 15px;
+    padding: 10px;
+    height: 350px;
+    }
+    h1{
+        font-size: 35px;
+    }
+    h1:hover{
+        font-size: 40px;
+    }
+}
+@media (max-width:450px) {
+    body::after{
+        position: absolute;
+        clip-path: circle(60% at bottom );
+    }
+    section{
+        width: 100%;
+        height: 80vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+    ul{
+        display: flex;
+        justify-content: center;
+        margin: 2px;
+        padding: 7px;
+        flex-direction: column;
+    }
+    .home{
+    margin-bottom: 7px;
+    }
+    .logo{
+        margin: 2px;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+    }
+    .arabic{
+        display: flex;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+    }
+    img {
+    width: 150px;
+    };
+    .container {
+    
+    
+    
+    height: 300px;
+    }
+    h1{
+        font-size: 35px;
+    }
+    h1:hover{
+        font-size: 40px;
+    }
+}
